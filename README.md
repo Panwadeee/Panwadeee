@@ -17,20 +17,20 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
 Third-year **Digital Science and Technology** student passionate about **computer vision** and **practical software development**. Hands-on experience with **YOLO11 object detection** and **full-stack web coursework**. Eager to contribute to real projects, receive feedback, and learn from an experienced engineering team.
 
-- 🎓 **Education:** B.Sc. Digital Science and Technology, Faculty of Science at Sriracha, Kasetsart University, Sriracha Campus (2024 – Expected 2028)
+-  **Education:** B.Sc. Digital Science and Technology, Faculty of Science at Sriracha, Kasetsart University, Sriracha Campus (2024 – Expected 2028)
 
-### 🏆 Awards
+### Awards
 
 - **4th Runner-Up (Rising Star Award)** – Build Your Future: Practical AI Bootcamp (Intermediate Course), AI-Bridge Human Resource Development: Endowed Courses by AMEICC (Nov 2026)
 - **Outstanding Project Proposal Award** – KU AI Pioneers: Forward Challenge, Kasetsart University (Feb 2026)
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 #### Programming Languages
 <p>
@@ -67,16 +67,16 @@ Third-year **Digital Science and Technology** student passionate about **compute
 
 ---
 
-### 📌 Featured Projects
+### Featured Projects
 
-#### ♻️ Smart E-Waste Identification and Management System
+#### Smart E-Waste Identification and Management System
 `YOLO11s` `Roboflow` `Google Colab` `React Native for Web`
 
 - Collaborated with a teammate on dataset preparation and trained a **YOLO11s** model on a Roboflow dataset to classify 8 e-waste categories.
 - Achieved test-set results of **mAP@50 0.840, Precision 0.857, and Recall 0.801**.
 - Built a basic web detection interface (**React Native for Web**) to test the model and co-authored the project report and research poster.
 
-#### 🛍️ Garnier Shop Web App & Chrono: Watch Store App <sub>(course project)</sub>
+#### Garnier Shop Web App & Chrono: Watch Store App <sub>(course project)</sub>
 `MySQL` `phpMyAdmin`
 
 - Developed web and mobile-style store applications featuring user/admin roles, product catalogs, category filters, and search.
@@ -84,9 +84,8 @@ Third-year **Digital Science and Technology** student passionate about **compute
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Panwadeee&show_icons=true&theme=tokyonight&include_all_commits=true&hide_rank=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Panwadeee&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Panwadeee&theme=tokyonight" alt="Profile Details" />
 </div>
