@@ -72,7 +72,7 @@ Third-year **Digital Science and Technology** student passionate about **compute
 #### ♻️ Smart E-Waste Identification and Management System
 `YOLO11s` `Roboflow` `Google Colab` `React Native for Web`
 
-- Collaborated with a teammate on dataset preparation and trained a **YOLO11s** model on a Roboflow dataset (70/15/15 split) to classify 8 e-waste categories.
+- Collaborated with a teammate on dataset preparation and trained a **YOLO11s** model on a Roboflow dataset to classify 8 e-waste categories.
 - Achieved test-set results of **mAP@50 0.840, Precision 0.857, and Recall 0.801**.
 - Built a basic web detection interface (**React Native for Web**) to test the model and co-authored the project report and research poster.
 
